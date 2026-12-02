@@ -1,0 +1,13 @@
+{
+  "name": "spot-the-difference",
+  "version": "1.0.0",
+  "description": "2인 온라인 틀린그림찾기 대결",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
